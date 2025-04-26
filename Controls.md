@@ -12,5 +12,5 @@
 
 # Train control
 [Left mouse+Hover train] = Select train
-## While train selected:
+### While train selected:
 [CTRL+Left mouse] = Move to location
